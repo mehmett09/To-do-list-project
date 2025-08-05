@@ -1,0 +1,212 @@
+* {
+    font-family: "Mozilla Headline", sans-serif;
+    
+    font-style: normal;
+    color: #FFECCC;
+}
+
+h1 {
+    font-family: "Mozilla Headline", sans-serif;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 2.5rem;
+    line-height: 3rem;
+    color: #FFECCC;
+}    
+
+
+
+body {
+    background-color: #722323;
+}
+
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.header .logo {
+    margin-right: 20px;
+}
+
+.header img {
+    color: #FFECCC;
+    width: 50px;
+    height: 50px;
+}
+
+.container {
+    width: 40%;
+    height: auto;
+    margin: auto;
+    
+    padding: 20px;
+    align-items: center;
+    justify-content: center;
+
+
+
+    .input {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        #taskInput {
+            width: 100%;
+            margin-right: 0px;
+            padding: 10px;
+            border: 2px solid #FFECCC;
+            border-radius: 20px 0px 0px 20px;
+            background-color: #722323;
+            color: #FFECCC;
+        }
+
+        #addTaskButton {
+            width: 20%;
+            padding: 10px;
+            border: 2px solid #FFECCC;
+            border-radius: 0px 20px 20px 0px;
+            background-color: #FFECCC;
+            color: #722323;
+            cursor: pointer;
+        }
+        
+    }
+
+    input:focus {
+        outline: none;
+        border: none;
+    }
+
+    .task{
+        margin-top: 40px;
+        width: 100%;
+        align-items: center;
+        justify-content: center;
+
+    }
+
+    .task ul {
+        width: 100%;
+        /* display: flex; */
+        align-items: center;
+        justify-content: center;
+        box-sizing: border-box;
+
+        li {
+            margin: auto;
+            margin-top: 20px;
+            padding-right: 10px;
+            width: 90%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px;
+            border: 1px solid #FFECCC;
+            border-radius: 9999px;
+        }
+
+            button {
+                background-color: #FFECCC;
+                color: #722323;
+                border: none;
+                border-radius: 9999px;
+            }
+
+            
+
+            span {
+                flex: 1;
+                margin-left: 10px;
+                color: #FFECCC;
+                font-size: 1.2rem;
+                white-space: nowrap;       
+                overflow: hidden;           
+                text-overflow: ellipsis;
+            }
+        }
+
+    }
+
+
+
+
+li input[type="checkbox"]:checked + span {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* Custom Checkbox Styles - Clean Version */
+.custom-checkbox {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    box-sizing: border-box;
+    flex: none !important;
+}
+
+.custom-checkbox input[type="checkbox"] {
+    display: none;
+}
+
+.custom-checkbox .checkmark {
+    width: 22px;
+    height: 22px;
+    background: #FFECCC;
+    border-radius: 50%;
+    border: 2px solid #FFECCC;
+    display: inline-block;
+    position: relative;
+    flex-shrink: 0;
+    box-sizing: border-box;
+}
+
+.custom-checkbox input[type="checkbox"]:checked + .checkmark::after {
+    content: "";
+    position: absolute;
+    left: 6px;
+    top: 4px;
+    width: 6px;
+    height: 12px;
+    border: solid #722323;
+    border-width: 0 2.5px 2.5px 0;
+    transform: rotate(45deg);
+    display: block;
+}
+
+li .todo-text {
+    margin-left: 8px;
+    font-size: 1.1rem;
+    color: #FFECCC;
+}
+li input[type="checkbox"]:checked ~ .todo-text {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+@media (max-width: 500px) {
+    .container {
+        width: 90%;
+        height: auto;
+    }
+
+    .header img {
+        width: 40px;
+        height: 40px;
+    }
+
+    h1 {
+        font-size: 2rem;
+        line-height: 2.5rem;
+    }
+    
+}
